@@ -14,6 +14,7 @@ RASSOR is a mobile robotic platform with a unique space regolith excavation capa
 
 JCB a construction company which manufactures different types of excavators used for digging, scooping, etc… the ‘JCB380LC XTRA’ is one of the latest state of the art excavators. Which has a maximum operating weight of 36,700 kg with an engine power of 212 KW which is one of the strongest and fastest excavators ever made.
 
+![](https://www.jcb.com/origin2017/~/asset/4/32599.ashx?format=50047|10000)
  
 			Fig-2-JCB excavator model JCB380LC XTRA
 
