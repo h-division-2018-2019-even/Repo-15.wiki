@@ -84,6 +84,9 @@ SI NO|Components used|Mechanism
 7|stepper motor|is a DC motor that works in descrete steps
 8|stepper motor driver|used to control stepper motor
 9|7805 IC|small electronic device made out of semiconductor material
+10|bread board|it is a construction base where connections are made
+11|LED lights|emit light 
+12|soldering gun|used to solder materials together  
 
 
 
