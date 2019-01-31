@@ -57,7 +57,7 @@ The main components I used:
 
 2.	EXCAVATOR WITH SYRINGE HYDRAULICS
 
-Excavators consists of a boom, stick, bucket and cab on a rotating platform known as the "house". The house sits atop an undercarriage with tracks or wheels. A cable-operated excavator uses winches and steel ropes to move. All movement and functions of a hydraulic excavator are accomplished through the use of hydraulic fluid, hydraulic cylinders and hydraulic motors.
+The excavators consists of a rotating platform known as the "house". The house sits atop an undercarriage with tracks or wheels. A cable-operated excavator uses winches and steel ropes to move. All movement and functions of a hydraulic excavator are accomplished through the use of hydraulic fluid, hydraulic cylinders and hydraulic motors.
 
 ![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg)
  
