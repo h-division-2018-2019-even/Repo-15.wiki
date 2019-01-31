@@ -75,8 +75,15 @@ COMPONENTS AND SUBCOMPONENTS REQUIRED
 
 SI NO|Components used|Mechanism
 -|-|-
-Arduino mega|
-+ cable|
+1|Arduino mega+ cable|it is a microcontroller chip used to control various devices
+2|IR sensor|is a type of sensor
+3|30 RPM DC motor|converts DC current to mechanical energy
+4|2 channel relay|acts as an electrically operated switch
+5|potentiometer 10K|used to measure EMF
+6|Toy servo SG90|motor used for precise position control
+7|stepper motor|is a DC motor that works in descrete steps
+8|stepper motor driver|used to control stepper motor
+9|7805 IC|small electronic device made out of semiconductor material
 
 
 
