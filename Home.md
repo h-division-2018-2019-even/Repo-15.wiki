@@ -1,4 +1,5 @@
 INTRODUCTION
+
 Excavation is the process of moving bulk material by digging, cutting and scooping. Excavation can be used to collect important natural resources from the environment. The term robotic excavation implies the application of state of the art robotic technology for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator. The evolution of excavating machines like cranes, bulldozers etc…have impacted the society in a positive way. Now the plans of sending the miniature bots to other planets for research is still in its state of infancy and much more remains to be developed yet.
 
 EXISTING SOLUTIONS TO PROBLEM
@@ -34,6 +35,34 @@ NASA's InSight lander opens a window into the "inner space" of Mars. Its instrum
 ![](https://img.purch.com/w/640/aHR0cDovL3d3dy5zcGFjZS5jb20vaW1hZ2VzL2kvMDAwLzA3Mi85NDEvaTAyLzA3LU1hcnMtSW5TaWdodC1MYW5kZXIuanBnPzE1MTQ0MzgwMzk=)
 
        Fig-4-INSIGHT LANDER
+
+
+DIY PROJECTS
+
+1.	FPV Internet Controlled Toy Excavator
+This project’s goal was to create an excavation bot with a first person camera view by reusing an old broken RC car. Controlled from a web browser from anywhere in the world with internet connection.
+The main components I used:
+•	rc toy excavator
+•	raspberry Pi 2 Model B
+•	USB WIFI adapter
+•	webcam
+•	sd card (16Gb was used here)
+•	Two external batteries (one of them an external usb battery)
+•	Dozens of jump wires
+•	Some tools ( Soldering iron, saw, scissors, screw drivers...)
+
+![](https://cdn.instructables.com/FC4/4HYN/INQBKQBH/FC44HYNINQBKQBH.LARGE.jpg?auto=webp&width=925) 
+  
+       Fig-5-FPV internet controlled bot
+
+2.	EXCAVATOR WITH SYRINGE HYDRAULICS
+
+Excavators consists of a boom, stick, bucket and cab on a rotating platform known as the "house". The house sits atop an undercarriage with tracks or wheels. A cable-operated excavator uses winches and steel ropes to move. All movement and functions of a hydraulic excavator are accomplished through the use of hydraulic fluid, hydraulic cylinders and hydraulic motors.
+
+![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg)
+ 
+        Fig-6-excavator with syringe hydraulics
+
 
 
 
