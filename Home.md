@@ -19,5 +19,21 @@ JCB a construction company which manufactures different types of excavators used
 			Fig-2-JCB excavator model JCB380LC XTRA
 
 
+3.	THE RUSSIAN LUNA-24
+
+Luna-24 is the 11th Soviet attempt to return samples of the soil from moon back to Earth with a robotic probe and the third successful mission concluding the entire program. 170.1 grams of soil was returned to earth by LUNA-24. Most importantly it featured a new type of rotary percussion drilling mechanism.
+
+![](http://2.bp.blogspot.com/-dqWwfFA7Tkc/U_fe7qiGJTI/AAAAAAAAeH0/JDnVHuQ2n2o/s1600/148350462.jpg)
+ 
+	Fig-3-LUNA-24
+
+4.	NASA’S INSIGHT LANDER
+
+NASA's InSight lander opens a window into the "inner space" of Mars. Its instruments dig deeper than ever into the Martian subsurface, which helps in seeking signatures of the processes that shaped the rocky planets of the inner Solar System.
+
+![](https://img.purch.com/w/640/aHR0cDovL3d3dy5zcGFjZS5jb20vaW1hZ2VzL2kvMDAwLzA3Mi85NDEvaTAyLzA3LU1hcnMtSW5TaWdodC1MYW5kZXIuanBnPzE1MTQ0MzgwMzk=)
+
+       Fig-4-INSIGHT LANDER
+
 
 
