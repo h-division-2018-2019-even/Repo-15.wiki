@@ -1,1 +1,22 @@
-Welcome to the Repo-15 wiki!
+INTRODUCTION
+Excavation is the process of moving bulk material by digging, cutting and scooping. Excavation can be used to collect important natural resources from the environment. The term robotic excavation implies the application of state of the art robotic technology for automating excavating machinery, so that such a machine can accomplish excavation tasks by itself and without the continuous supervision and intervention of an operator. The evolution of excavating machines like cranes, bulldozers etc…have impacted the society in a positive way. Now the plans of sending the miniature bots to other planets for research is still in its state of infancy and much more remains to be developed yet.
+
+EXISTING SOLUTIONS TO PROBLEM
+
+Some of the existing solutions to the given problem is as shown below-
+1.	Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator 
+RASSOR is a mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.
+![](https://technology.nasa.gov/t2media/tops/img/KSC-TOPS-7/RASSOR%202.0%20In%20Swamp%20Works%20Regolith%20Bin.jpg)
+ 
+			Fig-1- RASSOR-2
+ 
+2.	THE JCB EXCAVATOR- “JCB380LC XTRA”
+
+JCB a construction company which manufactures different types of excavators used for digging, scooping, etc… the ‘JCB380LC XTRA’ is one of the latest state of the art excavators. Which has a maximum operating weight of 36,700 kg with an engine power of 212 KW which is one of the strongest and fastest excavators ever made.
+
+ 
+			Fig-2-JCB excavator model JCB380LC XTRA
+
+
+
+
