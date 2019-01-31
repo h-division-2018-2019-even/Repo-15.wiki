@@ -63,6 +63,21 @@ Excavators consists of a boom, stick, bucket and cab on a rotating platform know
  
         Fig-6-excavator with syringe hydraulics
 
+3.       BLUETOOTH CONTROLLED ROBOT
+
+This robot works on Bluetooth wireless connection and has a camera which gives live feed
+
+![](https://cdn.instructables.com/F9F/GWC9/IL6XHVCT/F9FGWC9IL6XHVCT.LARGE.jpg?auto=webp&width=933)
+
+         Fig-7-Bluetooth bot
+
+COMPONENTS AND SUBCOMPONENTS REQUIRED
+
+SI NO|Components used|Mechanism
+-|-|-
+Arduino mega|
++ cable|
+
 
 
 
