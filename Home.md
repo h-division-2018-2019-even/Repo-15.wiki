@@ -73,9 +73,9 @@ This robot works on Bluetooth wireless connection and has a camera which gives l
 
 COMPONENTS AND SUBCOMPONENTS REQUIRED
 
-SI NO|Components used|Mechanism|links
+SI NO|Components used|Mechanism
 -|-|-
-1|Arduino mega+ cable|it is a microcontroller chip used to control various devices|https://store.arduino.cc/usa/arduino-mega-2560-rev3
+1|Arduino mega+ cable|it is a microcontroller chip used to control various devices
 2|IR sensor|is a type of sensor
 3|30 RPM DC motor|converts DC current to mechanical energy
 4|2 channel relay|acts as an electrically operated switch
