@@ -76,20 +76,21 @@ This robot works on Bluetooth wireless connection and has a camera which gives l
 
 COMPONENTS AND SUBCOMPONENTS REQUIRED
 
-|SI NO|Components used|Mechanism|
-|-|-|-|
-|1|Arduino mega+ cable|it is a microcontroller chip used to control various devices|
-|2|IR sensor|is a type of sensor|
-|3|30 RPM DC motor|converts DC current to mechanical energy|
-|4|2 channel relay|acts as an electrically operated switch|
-|5|potentiometer 10K|used to measure EMF|
-|6|Toy servo SG90|motor used for precise position control|
-|7|stepper motor|is a DC motor that works in descrete steps|
-|8|stepper motor driver|used to control stepper motor|
-|9|7805 IC|small electronic device made out of semiconductor material|
-|10|bread board|it is a construction base where connections are made|
-|11|LED lights|emit light|
-|12|soldering gun|used to solder materials together|  
+|SI NO|Components used|Mechanism|link|
+|-|-|-|-|
+|1|Arduino mega+ cable|it is a microcontroller chip used to control various devices|https://store.arduino.cc/usa/arduino-mega-2560-rev3|
+|2|IR sensor|is a type of sensor|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/|
+|3|30 RPM DC motor|converts DC current to mechanical energy|https://en.wikipedia.org/wiki/DC_motor|
+|4|2 channel relay|acts as an electrically operated switch|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module|
+|5|potentiometer 10K|used to measure EMF|https://en.wikipedia.org/wiki/Potentiometer|
+|6|Toy servo SG90|motor used for precise position control|https://www.sciencebuddies.org/science-fair-projects/references/introduction-to-servo-motors|
+|7|stepper motor|is a DC motor that works in descrete steps|https://en.wikipedia.org/wiki/Stepper_motor|
+|8|stepper motor driver|used to control stepper motor|https://www.orientalmotor.com/stepper-motors/index.html|
+|9|7805 IC|small electronic device made out of semiconductor material|https://electronicsforu.com/resources/learn-electronics/7805-ic-voltage-regulator|
+|10|bread board|it is a construction base where connections are made|http://wiring.org.co/learning/tutorials/breadboard/|
+|11|LED lights|emit light|https://en.wikipedia.org/wiki/LED_lamp|
+|12|soldering gun|used to solder materials together|https://en.wikipedia.org/wiki/Soldering_gun|
+  
 
 
 
