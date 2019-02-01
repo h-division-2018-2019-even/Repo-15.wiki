@@ -90,6 +90,13 @@ COMPONENTS AND SUBCOMPONENTS REQUIRED
 |10|bread board|it is a construction base where connections are made|http://wiring.org.co/learning/tutorials/breadboard/|
 |11|LED lights|emit light|https://en.wikipedia.org/wiki/LED_lamp|
 |12|soldering gun|used to solder materials together|https://en.wikipedia.org/wiki/Soldering_gun|
+
+REFERENCE
+1. by RP Mueller - ‎2012-https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20130008972.pdf
+2. https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
+3. www.russianspaceweb.com/luna24.html
+4. https://en.wikipedia.org/wiki/InSight
+
   
 
 
