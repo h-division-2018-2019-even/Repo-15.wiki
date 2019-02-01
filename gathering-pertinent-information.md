@@ -146,7 +146,7 @@ IDEAS OBSERVED
 
 video link: https://www.youtube.com/watch?v=VCPfdg5nTLI&t=54s
 
-2. The moon digger had a pad like collector which collected the soil, rocks and other resources but lacked a storage compartment. The idea was to add a storage compartment through which the collected materials can be stored.
+2. The moon digger had a pan like collector which collected the soil, rocks and other resources but lacked a storage compartment. The idea was to add a storage compartment through which the collected materials can be stored.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfDF-YZ8hvQErE4iVhVcaWTCifFw6fiq6W-RWrtrZXicPaKYD)
  
