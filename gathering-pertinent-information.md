@@ -7,6 +7,7 @@ EXISTING SOLUTIONS TO PROBLEM
 Some of the existing solutions to the given problem is as shown below-
 1.	Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator 
 RASSOR is a mobile robotic platform with a unique space regolith excavation capability. Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.
+
 ![](https://technology.nasa.gov/t2media/tops/img/KSC-TOPS-7/RASSOR%202.0%20In%20Swamp%20Works%20Regolith%20Bin.jpg)
  
 			Fig-1- RASSOR-2
@@ -36,6 +37,14 @@ NASA's InSight lander opens a window into the "inner space" of Mars. Its instrum
 
        Fig-4-INSIGHT LANDER
 
+ROBOT BADGER
+
+There are many types of robots made with different functions but never a robot with an underground digging function. The EU (European Union) have designed a robot that can do so called BADGER (roBot for Autonomous unDerGround trenchless opERations, mapping and navigation).
+
+![](https://spectrum.ieee.org/image/MjkyMjA1NA.jpeg)
+
+       Fig-5-BADGER
+
 
 DIY PROJECTS
 
@@ -53,7 +62,7 @@ The main components I used:
 
 ![](https://cdn.instructables.com/FC4/4HYN/INQBKQBH/FC44HYNINQBKQBH.LARGE.jpg?auto=webp&width=925) 
   
-       Fig-5-FPV internet controlled bot
+       Fig-6-FPV internet controlled bot
 reference link:https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/
 
 2.	EXCAVATOR WITH SYRINGE HYDRAULICS
@@ -62,16 +71,24 @@ The excavators consists of a rotating platform known as the "house". The house s
 
 ![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg)
  
-        Fig-6-excavator with syringe hydraulics
+        Fig-7-excavator with syringe hydraulics
 reference link:https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 
 3.       BLUETOOTH CONTROLLED ROBOT
 
-This robot works on Bluetooth wireless connection and has a camera which gives live feed
+This robot works on Bluetooth wireless connection and has a camera which gives live feed.
 
 ![](https://cdn.instructables.com/F9F/GWC9/IL6XHVCT/F9FGWC9IL6XHVCT.LARGE.jpg?auto=webp&width=933)
 
-         Fig-7-Bluetooth bot
+         Fig-8-Bluetooth bot
+
+4.PORTABLE BACKHOES DIY TRACK HOES EXCAVATOR GARDEN DIGGER
+
+This portable garden digger is a minimized version of an excavator, is used in gardening process helps farmers because it is cheaper, lighter then other small excavators. 
+
+![](https://images-na.ssl-images-amazon.com/images/I/718P15YT9jL._SL1500_.jpg)
+
+         Fig-9-garden digger
 
 
 COMPONENTS AND SUBCOMPONENTS REQUIRED
@@ -96,8 +113,54 @@ REFERENCE
 2. https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
 3. www.russianspaceweb.com/luna24.html
 4. https://en.wikipedia.org/wiki/InSight
+5. https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
-  
+DIRECT SOLUTIONS AVAILABLE TO PROBLEM
+
+1. TOP RACE TR-211 15 CHANNEL RC EXCAVATOR
+
+The TR-211 is one of the best in the line RC excavators made with durable metal weighing merely 907 grams it is created and sold by a company named 'TOP RACE' which is a well known company to manufacture RC vehicles. 
+
+![](https://images-na.ssl-images-amazon.com/images/I/71cJm8P67IL._SL1361_.jpg)
+          
+          Fig-10-TR-211
+
+Reference: https://www.amazon.in/Top-Race-TR-211-Channel-Excavator/dp/B0157CGVZ8/ref=pd_sim_21_1/261-3057241-0800741?_encoding=UTF8&pd_rd_i=B0157CGVZ8&pd_rd_r=cdb90773-2613-11e9-9974-ef219a5a62f9&pd_rd_w=lr7SE&pd_rd_wg=S9cDO&pf_rd_p=3ba80840-2950-4d64-ba61-c68a14bd0939&pf_rd_r=4GD8CD4PPXHYGD70CNZY&psc=1&refRID=4GD8CD4PPXHYGD70CNZY
+
+MINING ROBOT
+
+This is a robot that was built to drive into abandoned mineshafts to search for potash leftover from years ago. SuperDroid Robots built the platform to carry camera equipment and an array of other sensors to get feedback from underground. The platform was waterproof up to 50 feet.
+
+![](https://www.superdroidrobots.com/images/customPages/custom-mining-2_250.jpg)
+           
+          Fig-11-Mining bot
+
+IDEAS OBSERVED
+
+1. The first idea includes a caterpillar track (tank tyres/convayer) which has small rectangular like cups attached to it. It moves with the help of a motor and stores it in a back cart. This idea was first used in NASA's sixth annual robotics competition
+
+![Fig-11-caterpillar excavator](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGO4MyBUo36QlS5J6Y2WpOPW9IpFM0NvbWDF_4WoQ7EL6tghEM)
+
+         Fig-11-caterpillar excavator
+
+
+video link: https://www.youtube.com/watch?v=VCPfdg5nTLI&t=54s
+
+2. The moon digger had a pad like collector which collected the soil, rocks and other resources but lacked a storage compartment. The idea was to add a storage compartment through which the collected materials can be stored.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfDF-YZ8hvQErE4iVhVcaWTCifFw6fiq6W-RWrtrZXicPaKYD)
+ 
+          Fig-12-Moon digger
+
+Video link: https://www.youtube.com/watch?v=0oo4wGVwLy4
+
+
+
+
+
+
+
+
 
 
 
