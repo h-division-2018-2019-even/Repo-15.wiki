@@ -54,6 +54,7 @@ The main components I used:
 ![](https://cdn.instructables.com/FC4/4HYN/INQBKQBH/FC44HYNINQBKQBH.LARGE.jpg?auto=webp&width=925) 
   
        Fig-5-FPV internet controlled bot
+reference link:https://www.instructables.com/id/FPV-Internet-Controlled-Toy-Excavator/
 
 2.	EXCAVATOR WITH SYRINGE HYDRAULICS
 
@@ -62,6 +63,7 @@ The excavators consists of a rotating platform known as the "house". The house s
 ![](https://cdn.instructables.com/FH7/UJQL/IEFZV0E1/FH7UJQLIEFZV0E1.LARGE.jpg)
  
         Fig-6-excavator with syringe hydraulics
+reference link:https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 
 3.       BLUETOOTH CONTROLLED ROBOT
 
@@ -71,22 +73,23 @@ This robot works on Bluetooth wireless connection and has a camera which gives l
 
          Fig-7-Bluetooth bot
 
+
 COMPONENTS AND SUBCOMPONENTS REQUIRED
 
-SI NO|Components used|Mechanism
--|-|-
-1|Arduino mega+ cable|it is a microcontroller chip used to control various devices
-2|IR sensor|is a type of sensor
-3|30 RPM DC motor|converts DC current to mechanical energy
-4|2 channel relay|acts as an electrically operated switch
-5|potentiometer 10K|used to measure EMF
-6|Toy servo SG90|motor used for precise position control
-7|stepper motor|is a DC motor that works in descrete steps
-8|stepper motor driver|used to control stepper motor
-9|7805 IC|small electronic device made out of semiconductor material
-10|bread board|it is a construction base where connections are made
-11|LED lights|emit light 
-12|soldering gun|used to solder materials together  
+|SI NO|Components used|Mechanism|
+|-|-|-|
+|1|Arduino mega+ cable|it is a microcontroller chip used to control various devices|
+|2|IR sensor|is a type of sensor|
+|3|30 RPM DC motor|converts DC current to mechanical energy|
+|4|2 channel relay|acts as an electrically operated switch|
+|5|potentiometer 10K|used to measure EMF|
+|6|Toy servo SG90|motor used for precise position control|
+|7|stepper motor|is a DC motor that works in descrete steps|
+|8|stepper motor driver|used to control stepper motor|
+|9|7805 IC|small electronic device made out of semiconductor material|
+|10|bread board|it is a construction base where connections are made|
+|11|LED lights|emit light|
+|12|soldering gun|used to solder materials together|  
 
 
 
