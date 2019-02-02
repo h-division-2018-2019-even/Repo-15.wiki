@@ -188,7 +188,25 @@ COST ESTIMATION
 |5|stepper motor|125|
 |6|toy servo|70|
 |7|12V 2A adapter|150|
+|8|bread board|60|
+|9|7805 IC|10|
 
+REFERENCE
+1. by K Skonieczny (2011). Advantageous bucket-wheel configuration for lightweight planetary excavators.
+https://www.ri.cmu.edu/pub_files/2011/9/Skonieczny2011.pdf
+
+2. by K Skonieczny - Apr 17, 2013. Lightweight Robotic Excavation.
+http://panda.frc.ri.cmu.edu/projects/lunarExcavator/SkoniecznyThesis.pdf
+
+3. Matthew F.Delaney - January 2010. Investigating'Effectiveness'of' Small_scale'Lunar'Excavators
+http://www.cs.cmu.edu/afs/cs/user/mjs/ftp/thesis-program/2010/theses/delaney.pdf
+
+4. Sheridan, T .B. (1993) . Space Teleoperation Through Time Delay: Review and Prognosis. IEEE)
+Transactions)on)Robotics)and)Automation , 5922606. 
+
+5. ] K. Skonieczny, D. S. Wettergreen, and W. L. R. Whittaker, “Parameters governing regolith
+site work by small robots,” in ASCE Earth & Space 2010 Proceedings, (Honolulu, HI), March
+2010.
 
 
 
