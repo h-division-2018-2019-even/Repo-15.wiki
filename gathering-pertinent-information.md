@@ -11,7 +11,9 @@ RASSOR is a mobile robotic platform with a unique space regolith excavation capa
 ![](https://technology.nasa.gov/t2media/tops/img/KSC-TOPS-7/RASSOR%202.0%20In%20Swamp%20Works%20Regolith%20Bin.jpg)
  
 			Fig-1- RASSOR-2
- 
+
+ Reference- by RP Mueller - ‎2012-https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20130008972.pdf 
+
 2.	THE JCB EXCAVATOR- “JCB380LC XTRA”
 
 JCB a construction company which manufactures different types of excavators used for digging, scooping, etc… the ‘JCB380LC XTRA’ is one of the latest state of the art excavators. Which has a maximum operating weight of 36,700 kg with an engine power of 212 KW which is one of the strongest and fastest excavators ever made.
@@ -20,6 +22,7 @@ JCB a construction company which manufactures different types of excavators used
  
 			Fig-2-JCB excavator model JCB380LC XTRA
 
+ Reference- https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
 
 3.	THE RUSSIAN LUNA-24
 
@@ -29,6 +32,9 @@ Luna-24 is the 11th Soviet attempt to return samples of the soil from moon back 
  
 	Fig-3-LUNA-24
 
+
+Reference- www.russianspaceweb.com/luna24.html
+
 4.	NASA’S INSIGHT LANDER
 
 NASA's InSight lander opens a window into the "inner space" of Mars. Its instruments dig deeper than ever into the Martian subsurface, which helps in seeking signatures of the processes that shaped the rocky planets of the inner Solar System.
@@ -36,6 +42,8 @@ NASA's InSight lander opens a window into the "inner space" of Mars. Its instrum
 ![](https://img.purch.com/w/640/aHR0cDovL3d3dy5zcGFjZS5jb20vaW1hZ2VzL2kvMDAwLzA3Mi85NDEvaTAyLzA3LU1hcnMtSW5TaWdodC1MYW5kZXIuanBnPzE1MTQ0MzgwMzk=)
 
        Fig-4-INSIGHT LANDER
+
+Reference- https://en.wikipedia.org/wiki/InSight 
 
 ROBOT BADGER
 
@@ -45,6 +53,7 @@ There are many types of robots made with different functions but never a robot w
 
        Fig-5-BADGER
 
+Reference- https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 DIY PROJECTS
 
@@ -107,13 +116,6 @@ COMPONENTS AND SUBCOMPONENTS REQUIRED
 |10|bread board|it is a construction base where connections are made|http://wiring.org.co/learning/tutorials/breadboard/|
 |11|LED lights|emit light|https://en.wikipedia.org/wiki/LED_lamp|
 |12|soldering gun|used to solder materials together|https://en.wikipedia.org/wiki/Soldering_gun|
-
-REFERENCE
-1. by RP Mueller - ‎2012-https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20130008972.pdf
-2. https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
-3. www.russianspaceweb.com/luna24.html
-4. https://en.wikipedia.org/wiki/InSight
-5. https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 DIRECT SOLUTIONS AVAILABLE TO PROBLEM
 
