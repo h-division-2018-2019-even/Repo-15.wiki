@@ -84,7 +84,7 @@ This robot works on Bluetooth wireless connection and has a camera which gives l
 
 4.PORTABLE BACKHOES DIY TRACK HOES EXCAVATOR GARDEN DIGGER
 
-This portable garden digger is a minimized version of an excavator, is used in gardening process helps farmers because it is cheaper, lighter then other small excavators. 
+This portable garden digger is a portable version of an excavator, is used in gardening process helps farmers because it is cheaper, lighter then other small excavators. 
 
 ![](https://images-na.ssl-images-amazon.com/images/I/718P15YT9jL._SL1500_.jpg)
 
