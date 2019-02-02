@@ -148,11 +148,48 @@ video link: https://www.youtube.com/watch?v=VCPfdg5nTLI&t=54s
 
 2. The moon digger had a pan like collector which collected the soil, rocks and other resources but lacked a storage compartment. The idea was to add a storage compartment through which the collected materials can be stored.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfDF-YZ8hvQErE4iVhVcaWTCifFw6fiq6W-RWrtrZXicPaKYD)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRafGUZw7Y6j_zC02SvvGy2OudppMF1J9mV5ADyIzH8aKW_dlo6)
  
           Fig-12-Moon digger
 
 Video link: https://www.youtube.com/watch?v=0oo4wGVwLy4
+
+3. Conceptual discrete excavation robot with a front-loading bucket is a concept it can carry or dig more load at a time.
+   similar to the bulldozer we have but a smaller more portable version
+
+![](https://s0.yellowpages.com.au/201d3940-a5a8-46e3-8f50-184c5f36732b/mqe-marc-quarrell-excavations-bunbartha-3634-promo.jpg)
+
+           Fig-13-front bucket digger
+
+4. A Bucket-Drum Excavator, which is an adaptation of a bucket wheel this technique was used in the RASSOR. The small buckets scoop out the required materials as shown in Fig-15.
+
+![](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/0e471cde2f97b538d5f47e12b484376b/large.png)
+
+         Fig-14-RASSOR
+
+![](http://img.findpatent.ru/1159/11594297-o.jpg)
+
+       Fig-15-bucket drum
+
+5. The excavator similar to a crane with a scoop hand which it uses to scoop out the soil.
+
+![](http://s7d2.scene7.com/is/image/Caterpillar/C10081732?$cc-g$)
+
+     Fig-16-cat excvator
+
+COST ESTIMATION
+
+|SNO|COMPONENTS|PRICE(RS)|
+|-|-|-|
+|1|arduino mega|825|
+|2|IR sensor|75|
+|3|DC motor|180|
+|4|stepper motor driver|95|
+|5|stepper motor|125|
+|6|toy servo|70|
+|7|12V 2A adapter|150|
+
+
 
 
 
