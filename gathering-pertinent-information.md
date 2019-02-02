@@ -204,7 +204,7 @@ http://www.cs.cmu.edu/afs/cs/user/mjs/ftp/thesis-program/2010/theses/delaney.pdf
 4. Sheridan, T .B. (1993) . Space Teleoperation Through Time Delay: Review and Prognosis. IEEE)
 Transactions)on)Robotics)and)Automation , 5922606. 
 
-5. ] K. Skonieczny, D. S. Wettergreen, and W. L. R. Whittaker, “Parameters governing regolith
+5. K. Skonieczny, D. S. Wettergreen, and W. L. R. Whittaker, “Parameters governing regolith
 site work by small robots,” in ASCE Earth & Space 2010 Proceedings, (Honolulu, HI), March
 2010.
 
