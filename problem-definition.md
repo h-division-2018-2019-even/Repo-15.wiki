@@ -1,7 +1,7 @@
 1.
 |SI No|questions|answers|category|
 |-|-|-|-|
-|1|How many features will the excavator have|The excavator will have 2 features that is dig material and store it|objective|
+|1|How many features will the excavator have|The excavator will have 2 or more features|objective|
 |2|which terrain can it travel on|The excavator is an all terrain vehicle|objective|
 |3|How far is the range of the controller|The excavator an be controlled till a distance of 10m|objective|
 |4|How long will its battery power last|It should be able to last up to 2 hours or more|objective|
@@ -9,8 +9,8 @@
 |6|What is the size of the excavator|The length of the bot will be less than 1m|constraint|
 |7|What will be the weight of the excavator|The weight will be less than 8kg|constraint|
 |8|How much will it cost|It will cost less than 4000 RS|constraint|
-|9|How will the excavator dig|The excavator will dig with a bucket|function|
-|10|How does stable is it in rough terrain|The excavator is very stable and can be used in rough terrain|function|
+|9|How deep will it dig|The excavator will dig a little below ground level|function|
+|10|Does it include a storage compartment |The excavator has a storage function|function|
 |11|How maneuverable is the excavator|The excavator has high maneuverability|function|
 
 REQUIREMENT TABLE
@@ -67,5 +67,11 @@ PROBLEM DEFINITION VERSION 1.2
 To design an excavation bot which should cost less than 4000 Rs,should not weigh more than 8kgs and size should not exceed 1m
 
 FUNCTIONS
-1. 
+1. Storage function
+2. maneuverability
+3. digging
+
+PROBLEM DEFINITION VERSION 1.3
+
+To design an excavator bot which should include a storage function, should have high maneuverability, should be able to dig deep. 
 
