@@ -40,7 +40,7 @@ PAIRWISE COMPARISON CHART
 |Objectives|features|load|terrain|battery|range|
 |-|-|-|-|-|-|
 |features|****|2|1|1|0|2|
-|load|2|****|2|1|0|
+|load|1|****|2|1|0|
 |terrain|1|0|****|2|1|
 |battery|2|1|0|****|2|
 |range|0|2|1|0|****|
