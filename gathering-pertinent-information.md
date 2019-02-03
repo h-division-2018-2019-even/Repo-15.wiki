@@ -64,10 +64,10 @@ The main components I used:
 •	raspberry Pi 2 Model B
 •	USB WIFI adapter
 •	webcam
-•	sd card (16Gb was used here)
-•	Two external batteries (one of them an external usb battery)
-•	Dozens of jump wires
-•	Some tools ( Soldering iron, saw, scissors, screw drivers...)
+•	sd card minimum 8Gb
+•	Two external batteries
+•	jump wires
+•	Soldering iron, saw, scissors, screw drivers...etc
 
 ![](https://cdn.instructables.com/FC4/4HYN/INQBKQBH/FC44HYNINQBKQBH.LARGE.jpg?auto=webp&width=925) 
   
@@ -83,7 +83,7 @@ The excavators consists of a rotating platform known as the "house". The house s
         Fig-7-excavator with syringe hydraulics
 reference link:https://www.instructables.com/id/EXCAVATOR-WITH-SYRINGE-HYDRAULICS/
 
-3.       BLUETOOTH CONTROLLED ROBOT
+3. BLUETOOTH CONTROLLED ROBOT
 
 This robot works on Bluetooth wireless connection and has a camera which gives live feed.
 
