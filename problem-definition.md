@@ -64,7 +64,7 @@ CONSTRAINTS
 
 PROBLEM DEFINITION VERSION 1.2
 
-To design an excavation bot which should cost less than 4000 Rs,should not weigh more than 8kgs and size should not exceed 1m
+Design an excavation bot which should cost less than 4000 Rs,should not weigh more than 8kgs and size should not exceed 1m
 
 FUNCTIONS
 1. Storage function
@@ -73,5 +73,5 @@ FUNCTIONS
 
 PROBLEM DEFINITION VERSION 1.3
 
-To design an excavator bot which should include a storage function, should have high maneuverability, should be able to dig deep. 
+Design an excavator bot which should include a storage function, should have high maneuverability, should be able to dig deep. 
 
