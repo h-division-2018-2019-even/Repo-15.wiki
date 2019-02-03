@@ -55,7 +55,7 @@ OBJECTIVES IN THE ORDER OF IMPORTANCE
 
 PROBLEM DEFINITION VERSION 1.1
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is all terrain vehicle, has a long lasting battery and a control range up to 10m. be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is an all terrain vehicle, has a long lasting battery and a control range up to 10m. be helpful for collecting sample (mud, sand or gravels) for scientific study. 
 
 
 CONSTRAINTS
@@ -65,7 +65,7 @@ CONSTRAINTS
 
 PROBLEM DEFINITION VERSION 1.2
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is all terrain vehicle, has a long lasting battery and a control range up to 10m which should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is an all terrain vehicle, has a long lasting battery and a control range up to 10m which should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
 
 
 FUNCTIONS
@@ -75,6 +75,6 @@ FUNCTIONS
 
 PROBLEM DEFINITION VERSION 1.3
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is all terrain vehicle, has a long lasting battery and a control range up to 10m which should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m should include a storage function, should have high maneuverability, should be able to dig deep and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is an all terrain vehicle, has a long lasting battery and a control range up to 10m which should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m should include a storage function, should have high maneuverability, should be able to dig deep and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
  
 
