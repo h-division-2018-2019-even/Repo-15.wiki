@@ -191,6 +191,7 @@ COST ESTIMATION
 |7|12V 2A adapter|150|
 |8|bread board|60|
 |9|7805 IC|10|
+|-|Total|1590|
 
 REFERENCE
 1. by K Skonieczny (2011). Advantageous bucket-wheel configuration for lightweight planetary excavators.
