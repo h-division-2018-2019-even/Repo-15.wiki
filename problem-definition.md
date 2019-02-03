@@ -55,7 +55,7 @@ OBJECTIVES IN THE ORDER OF IMPORTANCE
 
 PROBLEM DEFINITION VERSION 1.1
 
-To design an excavation Bot which can carry a load more than 150gm, which is all terrain, has a long lasting battery and a control range up to 10m.
+Design an excavation Bot which can carry a load more than 150gm, which is all terrain vehicle, has a long lasting battery and a control range up to 10m.
 
 CONSTRAINTS
 1. cost should not exceed 4000 Rs
