@@ -54,6 +54,7 @@ OBJECTIVES IN THE ORDER OF IMPORTANCE
 5. range
 
 PROBLEM DEFINITION VERSION 1.1
+
 ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is all terrain vehicle, has a long lasting battery and a control range up to 10m. be helpful for collecting sample (mud, sand or gravels) for scientific study. 
 
 
