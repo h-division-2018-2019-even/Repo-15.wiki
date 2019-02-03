@@ -57,6 +57,7 @@ There are many types of robots made with different functions but never a robot w
 DIY PROJECTS
 
 1.	FPV Internet Controlled Toy Excavator
+
 This project’s goal was to create an excavation bot with a first person camera view by reusing an old broken RC car. Controlled from a web browser from anywhere in the world with internet connection.
 The main components I used:
 •	rc toy excavator
