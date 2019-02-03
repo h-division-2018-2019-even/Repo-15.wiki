@@ -12,7 +12,6 @@ RASSOR is a mobile robotic platform with a unique space regolith excavation capa
  
 			Fig-1- RASSOR-2
 
- Reference- by RP Mueller - ‎2012-https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20130008972.pdf 
 
 2.	THE JCB EXCAVATOR- “JCB380LC XTRA”
 
@@ -22,7 +21,7 @@ JCB a construction company which manufactures different types of excavators used
  
 			Fig-2-JCB excavator model JCB380LC XTRA
 
- Reference- https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
+
 
 3.	THE RUSSIAN LUNA-24
 
@@ -33,7 +32,7 @@ Luna-24 is the 11th Soviet attempt to return samples of the soil from moon back 
 	Fig-3-LUNA-24
 
 
-Reference- www.russianspaceweb.com/luna24.html
+
 
 4.	NASA’S INSIGHT LANDER
 
@@ -43,7 +42,7 @@ NASA's InSight lander opens a window into the "inner space" of Mars. Its instrum
 
        Fig-4-INSIGHT LANDER
 
-Reference- https://en.wikipedia.org/wiki/InSight 
+
 
 ROBOT BADGER
 
@@ -53,7 +52,7 @@ There are many types of robots made with different functions but never a robot w
 
        Fig-5-BADGER
 
-Reference- https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+
 
 DIY PROJECTS
 
@@ -202,6 +201,16 @@ http://panda.frc.ri.cmu.edu/projects/lunarExcavator/SkoniecznyThesis.pdf
 
 3. Matthew F.Delaney - January 2010. Investigating'Effectiveness'of' Small_scale'Lunar'Excavators
 http://www.cs.cmu.edu/afs/cs/user/mjs/ftp/thesis-program/2010/theses/delaney.pdf
+
+4. by RP Mueller - ‎2012-https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20130008972.pdf 
+
+5. https://www.jcb.com/en-in/products/excavators/jcb-380lc-xtra
+
+6. www.russianspaceweb.com/luna24.html
+
+7. https://en.wikipedia.org/wiki/InSight 
+
+8. https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 
 
