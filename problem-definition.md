@@ -8,15 +8,16 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |1|How many features will the excavator have|The excavator will have 2 or more features|objective|
 |2|which terrain can it travel on|The excavator is an all terrain vehicle|objective|
 |3|What is the purpose of the bot|it will be used to collect mud, sand and gravel|objective|
-|4|How far is the range of the controller|The excavator an be controlled till a distance of 10m|constraint|
-|4|How long will its battery power last|It should be able to last up to 2 hours or more|constraint|
-|5|How much load can it carry|It should be able to carry more than 150 gm|constraint|
-|6|What is the size of the excavator|The length of the bot will be less than 1m|constraint|
-|7|What will be the weight of the excavator|The weight will be less than 8kg|constraint|
-|8|How much will it cost|It will cost less than 4000 RS|constraint|
-|9|How deep will it dig|The excavator will dig a little below ground level|function|
-|10|Does it include a storage compartment |The excavator has a storage function|function|
-|11|Does it detect obstacles|It includes a sensor which detects obstacles|function|
+|4|will the excavator be portable|The excavator is portable in size|objective|
+|5|How far is the range of the controller|The excavator an be controlled till a distance of 10m|constraint|
+|6|How long will its battery power last|It should be able to last up to 2 hours or more|constraint|
+|7|How much load can it carry|It should be able to carry more than 150 gm|constraint|
+|8|What is the size of the excavator|The length of the bot will be less than 1m|constraint|
+|9|What will be the weight of the excavator|The weight will be less than 8kg|constraint|
+|10|How much will it cost|It will cost less than 4000 RS|constraint|
+|11|How deep will it dig|The excavator will dig a little below ground level|function|
+|12|Does it include a storage compartment |The excavator has a storage function|function|
+|13|Does it detect obstacles|It includes a sensor which detects obstacles|function|
 
 REQUIREMENT TABLE
 
