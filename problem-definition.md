@@ -37,7 +37,6 @@ CLIENTS OBJECTIVE
 |3|Should be all terrain|
 |4|Long lasting battery|
 |5|should be able able to carry heavy load|
-|-|-|
 
 PAIRWISE COMPARISON CHART
 
