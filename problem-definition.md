@@ -15,7 +15,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |8|How much will it cost|It will cost less than 4000 RS|constraint|
 |9|How deep will it dig|The excavator will dig a little below ground level|function|
 |10|Does it include a storage compartment |The excavator has a storage function|function|
-|11|How maneuverable is the excavator|The excavator has high maneuverability|function|
+|11|Does it detect obstacles|It includes a sensor which detects obstacles|function|
 
 REQUIREMENT TABLE
 
@@ -73,11 +73,11 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 
 FUNCTIONS
 1. Storage function
-2. maneuverability
+2. obstacle detection
 3. digging
 
 PROBLEM DEFINITION VERSION 1.3
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is an all terrain vehicle, has a long lasting battery and a control range up to 10m, should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, it should include a storage function,along with high maneuverability and must be able to dig deep and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which can carry a load more than 150gm, which is an all terrain vehicle, has a long lasting battery and a control range up to 10m, should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, it should include a storage function,along with obstacle detection and must be able to dig deep and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
  
 
