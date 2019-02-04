@@ -18,6 +18,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |11|How deep will it dig|The excavator will dig a little below ground level|function|
 |12|Does it include a storage compartment |The excavator has a storage function|function|
 |13|Does it detect obstacles|It includes a sensor which detects obstacles|function|
+|14|How will the excavator be controlled|the excavator will have wireless controls|function|
 
 REQUIREMENT TABLE
 
