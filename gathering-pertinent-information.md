@@ -91,7 +91,7 @@ This robot works on Bluetooth wireless connection and has a camera which gives l
 
          Fig-8-Bluetooth bot
 
-4.PORTABLE BACKHOES DIY TRACK HOES EXCAVATOR GARDEN DIGGER
+4. PORTABLE DIY BACKHOES EXCAVATOR GARDEN DIGGER
 
 This portable garden digger is a portable version of an excavator, is used in gardening process helps farmers because it is cheaper, lighter then other small excavators. 
 
