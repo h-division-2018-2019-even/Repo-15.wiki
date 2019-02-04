@@ -5,7 +5,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 1.
 |SI No|questions|answers|category|
 |-|-|-|-|
-|1|How many features will the excavator have|The excavator will have 2 or more features|objective|
+|1|How many features will the excavator have|The excavator will include digging and storing|objective|
 |2|which terrain can it travel on|The excavator is an all terrain vehicle|objective|
 |3|What is the purpose of the bot|it will be used to collect mud, sand and gravel|objective|
 |4|will the excavator be portable|The excavator is portable in size|objective|
