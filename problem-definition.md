@@ -37,13 +37,13 @@ CLIENTS OBJECTIVE
 
 PAIRWISE COMPARISON CHART
 
-|Objectives|features|load|terrain|battery|range|
-|-|-|-|-|-|-|
-|features|****|2|1|1|0|2|
-|load|1|****|2|1|0|
-|terrain|1|0|****|2|1|
-|battery|2|1|0|****|2|
-|range|0|2|1|0|****|
+|Objectives|features|load|terrain|battery|range|Total|
+|-|-|-|-|-|-|-|
+|features|****|2|1|1|0|2|6|
+|load|1|****|1|1|0|3|
+|terrain|1|0|****|2|1|4|
+|battery|2|1|0|****|2|4|
+|range|0|2|1|0|****|3|
 
 OBJECTIVES IN THE ORDER OF IMPORTANCE
 
