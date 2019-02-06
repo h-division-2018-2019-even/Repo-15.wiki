@@ -45,11 +45,11 @@ PAIRWISE COMPARISON CHART
 
 |Objectives|features|load|terrain|battery|range|Total|
 |-|-|-|-|-|-|-|
-|features|****|2|1|1|0|2|6|
+|features|****|1|1|1|0|1|4|
 |load|1|****|1|1|0|3|
-|terrain|1|0|****|2|1|4|
-|battery|2|1|0|****|2|4|
-|range|0|2|1|0|****|3|
+|terrain|1|0|****|1|1|3|
+|battery|0|1|0|****|1|2|
+|range|0|0|1|0|****|1|
 
 OBJECTIVES IN THE ORDER OF IMPORTANCE
 
