@@ -15,12 +15,10 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |8|What is the size of the excavator|The length of the bot will be less than 1m|constraint|
 |9|What will be the weight of the excavator|The weight will be less than 8kg|constraint|
 |10|How much will it cost|It will cost less than 4000 RS|constraint|
-|11|How deep will it dig|The excavator will dig a little below ground level|function|
-|12|Does it include a storage compartment |The excavator has a storage function|function|
-|13|Does it detect obstacles|It includes a sensor which detects obstacles|function|
-|14|How will the excavator be controlled|the excavator will have wireless controls|function|
-|15|will it detect obstacles|it will include proximity sensors|function|
-|16|should it include moisture detector|it will include moisture detector|function|
+|11|Does it include a storage compartment |The excavator has a storage function|function|
+|12|Does it detect obstacles|It includes a sensor which detects obstacles|function|
+|13|How will the excavator be controlled|the excavator will have wireless controls|function|
+|14|should it include moisture detector|it will include moisture detector|function|
 
 REQUIREMENT TABLE
 
@@ -50,8 +48,8 @@ PAIRWISE COMPARISON CHART
 |user friendly|****|1|1|1|0|1|4|
 |portability|1|****|1|1|0|3|
 |terrain|1|0|****|1|1|3|
-|storage|0|1|0|****|1|2|
-|digging|0|0|1|0|****|1|
+|storage|1|0|0|****|1|2|
+|digging|1|0|1|0|****|1|
 
 OBJECTIVES IN THE ORDER OF IMPORTANCE
 
