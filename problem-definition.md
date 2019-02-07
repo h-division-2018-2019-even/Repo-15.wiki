@@ -49,7 +49,7 @@ PAIRWISE COMPARISON CHART
 |portability|1|****|1|1|0|3|
 |terrain|1|0|****|1|1|3|
 |storage|1|0|0|****|1|2|
-|digging|1|0|1|0|****|1|
+|digging|1|0|1|0|****|2|
 
 OBJECTIVES IN THE ORDER OF IMPORTANCE
 
