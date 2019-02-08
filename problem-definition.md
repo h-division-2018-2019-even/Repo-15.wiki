@@ -36,10 +36,10 @@ CLIENTS OBJECTIVE
 |SI NO|Objectives|
 |-|-|
 |1|The excavation bot should be user friendly|
-|2|excavation bot should include a storage compartment|
-|3|excavation bot Should work in all terrain|
-|4|excavation bot should be able to dig|
-|5|excavation bot should be should be portable|
+|2|The excavation bot should include a storage compartment|
+|3|The excavation bot Should work in all terrain|
+|4|The excavation bot should be able to dig|
+|5|The excavation bot should be portable|
 
 PAIRWISE COMPARISON CHART
 
