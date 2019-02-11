@@ -24,3 +24,11 @@ BLACK BOX
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Black%20box.png)
 
+MAIN FUNCTIONS
+
+1.
+
+FUNCTIONAL TREE
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/FUNCTIONAL%20TREE.png)
+
