@@ -81,7 +81,7 @@ CONCEPT-4
 
 This version has a bucket digger in between. The materials are stored in the bucket itself,Uses tires for locomotion.
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%204.jpeg)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%2042.jpeg)
 
             Fig-4-concept 4
 
