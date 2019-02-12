@@ -52,24 +52,37 @@ CONCEPTS
 
 CONCEPT-1
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%201.jpeg)
-
 This excavator concept includes a wagon on wheels with a bucket at the front for collection and a storage compartment.
 
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%201.jpeg)
+
+            Fig-1-concept 1
 
 CONCEPT-2
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%202.jpeg)
 
 This concept has a convener typr digger with cups to collect the material (it is also called caterpillar digger) has a storage unit and uses wheels for motion
 
-CONCEPT-3
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%202.jpeg)
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%203.jpeg)
+          Fig-2-concept 2
+
+
+CONCEPT-3
 
 Here the excavator uses a bucket drum type mechanism for excavation does not contain a storage compartment, uses caterpillar tracks for motion.
 
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%203.jpeg)
+
+          Fig-3-concept 3
+
+
 CONCEPT-4
 
+This version has a bucket digger in between. The materials are stored in the bucket itself,Uses tires for locomotion.
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%204.jpeg)
+
+            Fig-4-concept 4
 
 
