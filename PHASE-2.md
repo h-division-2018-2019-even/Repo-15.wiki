@@ -59,3 +59,9 @@ This excavator concept includes a wagon on wheels with a bucket at the front for
 
 CONCEPT-2
 
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%202.jpeg)
+
+This concept has a convener typr digger with cups to collect the material (it is also called caterpillar digger) has a storage unit and uses wheels for motion
+
+CONCEPT-3
+
