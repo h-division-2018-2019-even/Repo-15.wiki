@@ -46,3 +46,16 @@ MORPHOLOGICAL CHART
 |Moisture detection|![](https://www.first-sensor.com/cms/upload/productimages/products/hcl_drucksensoren.jpg)[VOLUMETRIC SENSORS]|![](https://hackster.imgix.net/uploads/attachments/522393/sensor_vcxuNWhDBq.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)[RESISTIVE MOISTURE SENSORS]|![](https://i.ebayimg.com/images/g/z5kAAOSw9mpaS6Pj/s-l300.jpg)[CAPACITIVE MOISTURE SENSOR]|
 |Locomotion|![](https://previews.123rf.com/images/oktober64/oktober641707/oktober64170700027/82153025-tank-caterpillar-track-with-wheels-.jpg)[CATERPILLAR TRACKS]|![](https://www.tirebuyer.com/medias/sys_master/hf8/h9c/9171220496414.jpg)[Tyres/wheels]|![](https://images-na.ssl-images-amazon.com/images/I/41Sha8le-eL._SY355_.jpg)[SPIDER BOT]|
 |Wireless control|![](https://img.dxcdn.com/productimages/sku_400559_1.jpg)[WIFI MODULE]|![](https://img.dxcdn.com/productimages/sku_386950_1.jpg)[BLUETOOTH MODULE]|![](https://electrosome.com/wp-content/uploads/2013/06/ASK-RF-Modules-Trasmitter-and-Receiver.jpg)[ASK RF TRANSMITTER, ASK RF RECEIVER]|
+
+
+CONCEPTS
+
+CONCEPT-1
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%201.jpeg)
+
+This excavator concept includes a wagon on wheels with a bucket at the front for collection and a storage compartment.
+
+
+CONCEPT-2
+
