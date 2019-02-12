@@ -65,3 +65,11 @@ This concept has a convener typr digger with cups to collect the material (it is
 
 CONCEPT-3
 
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%203.jpeg)
+
+Here the excavator uses a bucket drum type mechanism for excavation does not contain a storage compartment, uses caterpillar tracks for motion.
+
+CONCEPT-4
+
+
+
