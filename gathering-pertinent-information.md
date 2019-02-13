@@ -169,15 +169,12 @@ Video link: https://www.youtube.com/watch?v=0oo4wGVwLy4
 
          Fig-14-RASSOR
 
-![](http://img.findpatent.ru/1159/11594297-o.jpg)
-
-       Fig-15-bucket drum
 
 5. The excavator similar to a crane with a scoop hand which it uses to scoop out the soil.
 
 ![](http://s7d2.scene7.com/is/image/Caterpillar/C10081732?$cc-g$)
 
-     Fig-16-cat excvator
+     Fig-15-cat excvator
 
 COST ESTIMATION
 
