@@ -35,7 +35,7 @@ MAIN FUNCTIONS
 
 FUNCTIONAL TREE
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/FUNCTIONAL%20TREE.png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/functional%20tree%202.png)
 
 MORPHOLOGICAL CHART
 
