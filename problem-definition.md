@@ -54,8 +54,8 @@ PAIRWISE COMPARISON CHART
 OBJECTIVES IN THE ORDER OF IMPORTANCE
 
 1. user friendly
-2. terrain
-3. digging 
+2. Digging
+3. Terrain
 4. storage
 5. portability
 
