@@ -1,4 +1,5 @@
-WEIGHTS ASSIGNED TO PRIority objectives
+WEIGHTS ASSIGNED TO PRIORITY OBJECTIVES
+
 |Objectives|Weightage|
 |-|-|
 |User friendly|9|
