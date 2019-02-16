@@ -43,5 +43,11 @@ JUSTIFICATION OF PUGH CHART
 ||storage|+|even though it does not include a storage compartment it can store enough samples|
 ||portability|++|smallest among all|
 
+SELECTED DESIGN
+
+Keeping in mind the scores given the selected design is **design 1**
+
+CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS 
+
 
 
