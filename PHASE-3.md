@@ -15,8 +15,33 @@ PUGH chart
 |User friendly|9|++|+|Reference|+|
 |digging|7|++|--|Reference|+|
 |terrain|6|-|--|Reference|-|
-|storage|5|++|--|Reference|+|
+|storage|5|++|+|Reference|+|
 |portability|4|+|-|Reference|++|
-|+ score|=|46|9|Reference|20|
-|- score|=|6|40|Reference|6|
-|Total|=|40|-31|Reference|14|
+|+ score|=|46|14|Reference|20|
+|- score|=|6|30|Reference|6|
+|Total|=|40|-26|Reference|14|
+
+JUSTIFICATION OF PUGH CHART
+
+|Design|Objective|score given|justification|
+|-|-|-|-|
+||user friendly|++|this is because it has a very simple mechanism|
+||digging|++|as it has a big bucket it can dig deep|
+|1|terrain|-|the wheels are not the best for rough/harsh terrain|
+||storage|++|as it has a big compartment it can store more samples|
+||portability|+|as it does not include a lot of complicated mechanisms it is portable|
+|||||
+||user friendly|+|as it does not include complicated mechanism|
+||digging|--|as it cannot collect much because of its mechanism|
+|2|terrain|-|wheels are not that good for harsh terrain|
+||storage|+|it includes a large storage to compensate the digging ability|
+||portability|+|it includes a simpler mechanism then design 3 and is smaller|
+|||||
+||user friendly|+|It is simpler and easier to use|
+||digging|+|contains a pan that can collect more amount of samples|
+|4|terrain|-|track wheels perform better in rough terrain|
+||storage|+|even though it does not include a storage compartment it can store enough samples|
+||portability|++|smallest among all|
+
+
+
