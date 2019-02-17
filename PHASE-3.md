@@ -65,9 +65,9 @@ SYSTEM INTERACTION DETAILS TABLE
  
 |SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|MOISTURE DETECTION|
 |-|-|-|-|-|-|
-|1|Material|||||
-|2|Data|||||
-|3|Energy|||||
+|1|Material||*|*||
+|2|Data|*|*||*|
+|3|Energy|*|*|*|*|
 |4|Spatial|||||
 
 2. OBSTACLE DETECTION
