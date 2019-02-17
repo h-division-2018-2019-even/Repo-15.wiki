@@ -56,4 +56,52 @@ SUB-FUNCTIONS
 1. Initializing
 2. Digging
 3. storing
+4. Obstacle detection
+5. moisture sensing
 
+SYSTEM INTERACTION DETAILS TABLE
+
+1. INITIALIZING
+ 
+|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|MOISTURE DETECTION|
+|-|-|-|-|-|-|
+|1|Material|||||
+|2|Data|||||
+|3|Energy|||||
+|4|Spatial|||||
+
+2. OBSTACLE DETECTION
+
+|SNO|INTERACTIONS|DIGGING|STORING|MOISTURE DETECTION|INITIALIZING|
+|-|-|-|-|-|-|
+|1|Material|||||
+|2|Data|||||
+|3|Energy|||||
+|4|Spatial|||||
+
+3. DIGGING
+
+|SNO|INTERACTIONS|OBSTACLE DETECTION|STORING|MOISTURE DETECTION|INITIALIZING|
+|-|-|-|-|-|-|
+|1|Material|||||
+|2|Data|||||
+|3|Energy|||||
+|4|Spatial|||||
+
+4. STORING
+
+|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|MOISTURE DETECTION|INITIALIZING|
+|-|-|-|-|-|-|
+|1|Material|||||
+|2|Data|||||
+|3|Energy|||||
+|4|Spatial|||||
+
+5. MOISTURE SENSING
+
+|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|INITIALIZING|
+|-|-|-|-|-|-|
+|1|Material|||||
+|2|Data|||||
+|3|Energy|||||
+|4|Spatial|||||
