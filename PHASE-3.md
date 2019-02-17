@@ -59,6 +59,10 @@ SUB-FUNCTIONS
 4. Obstacle detection
 5. moisture sensing
 
+CLUSTERING FUNCTIONS TO FORM SUB SYSTEMS
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/heirarchy.png)
+
 SYSTEM INTERACTION DETAILS TABLE
 
 1. INITIALIZING
