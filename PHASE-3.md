@@ -53,7 +53,7 @@ CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS
 
 FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
-
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/functional%20tree%202.png)
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/component%20heirarchy.png)
 
