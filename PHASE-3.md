@@ -51,6 +51,12 @@ CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/glassbox%20fn%20and%20sub%20fn.png)
 
+FUNCTIONAL TREE VS COMPONENT HIERARCHY
+
+
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/component%20heirarchy.png)
+
 SUB-FUNCTIONS
 
 1. Initializing
