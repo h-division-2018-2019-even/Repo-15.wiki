@@ -47,7 +47,9 @@ SELECTED DESIGN
 
 Keeping in mind the scores given the selected design is **design 1**
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/IMG_20190220_215545.jpg)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/IMG_20190221_161627__01.jpg)
+
+
 
 CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS 
 
