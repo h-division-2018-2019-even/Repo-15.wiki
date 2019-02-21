@@ -59,7 +59,7 @@ FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/component%20heirarchy.png)
 
-SUB-FUNCTIONS
+SUB-SYSTEM'S
 
 1. Initializing motion and Obstacle detection
 2. Digging
