@@ -55,7 +55,7 @@ CONCEPT-1
 
 This excavator concept includes a wagon on wheels with a bucket at the front for collection and a storage compartment.
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%201.jpeg)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/IMG_20190220_215545.jpg)
 
             Fig-1-concept 1
 
