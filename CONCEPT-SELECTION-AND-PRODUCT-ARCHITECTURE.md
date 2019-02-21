@@ -53,7 +53,7 @@ Keeping in mind the scores given the selected design is **design 1**
 
 CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS 
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/glassbox%20fn%20and%20sub%20fn.png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/glass.png)
 
 FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
