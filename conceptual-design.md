@@ -49,7 +49,7 @@ SWITCH OFF
 
 |sno|USER INTERACTION|SYSTEM BEHAVIOR|
 |-|-|-|	
-|13|Switch off| Shuts off|
+|13|Switch off the excavator| Shuts off|
 
 GLASS BOX
 
