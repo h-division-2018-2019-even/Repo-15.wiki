@@ -47,7 +47,7 @@ SELECTED DESIGN
 
 Keeping in mind the scores given the selected design is **design 1**
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/concept%201.jpeg)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/IMG_20190220_215545.jpg)
 
 CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS 
 
@@ -113,7 +113,7 @@ SYSTEM INTERACTION DETAILS TABLE
 
 |SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|INITIALIZING MOTION|
 |-|-|-|-|-|-|
-|1|Material|||||
-|2|Data|||||
+|1|Material|||*||
+|2|Data|||*||
 |3|Energy|||||
 |4|Spatial|||||
