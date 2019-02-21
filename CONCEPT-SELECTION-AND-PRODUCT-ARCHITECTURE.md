@@ -74,36 +74,36 @@ SYSTEM INTERACTION DETAILS TABLE
 
 1. INITIALIZING MOTION AND OBSTACLE DETECTION
  
-|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|MOISTURE DETECTION|
+|SNO|INTERACTIONS|DIGGING|STORING|MOISTURE DETECTION|
 |-|-|-|-|-|-|
-|1|Material||*|||
-|2|Data|*|*|||
-|3|Energy|*|*|||
-|4|Spatial|*|*|||
+|1|Material|*|||
+|2|Data|*|||
+|3|Energy|*|||
+|4|Spatial|*|||
 
 2. DIGGING
 
-|SNO|INTERACTIONS|OBSTACLE DETECTION|STORING|MOISTURE DETECTION|INITIALIZING MOTION|
+|SNO|INTERACTIONS|STORING|MOISTURE DETECTION|INITIALIZING MOTION|
 |-|-|-|-|-|-|
-|1|Material||*|*||
-|2|Data|*||*|*|
-|3|Energy|*|*||*|
-|4|Spatial|*||||
+|1|Material|*|*||
+|2|Data||*|*|
+|3|Energy|*||*|
+|4|Spatial||||
 
 3. STORING
 
-|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|MOISTURE DETECTION|INITIALIZING MOTION|
+|SNO|INTERACTIONS|DIGGING|MOISTURE DETECTION|INITIALIZING MOTION|
 |-|-|-|-|-|-|
-|1|Material||*|||
-|2|Data||*||*|
-|3|Energy||*|||
-|4|Spatial|||||
+|1|Material|*|||
+|2|Data|*||*|
+|3|Energy|*|||
+|4|Spatial||||
 
 4. MOISTURE SENSING
 
-|SNO|INTERACTIONS|OBSTACLE DETECTION|DIGGING|STORING|INITIALIZING MOTION|
-|-|-|-|-|-|-|
-|1|Material|||*||
-|2|Data|||*||
-|3|Energy|||||
-|4|Spatial|||||
+|SNO|INTERACTIONS|DIGGING|STORING|INITIALIZING MOTION|
+|-|-|-|-|-|
+|1|Material||*||
+|2|Data||*||
+|3|Energy||||
+|4|Spatial||||
