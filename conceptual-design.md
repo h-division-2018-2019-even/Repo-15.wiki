@@ -1,18 +1,54 @@
+INITIALIZING
 
 |sno|USER INTERACTION|SYSTEM BEHAVIOR|
 |-|-|-|
 |1|Switch on|starts|
+
+MOVEMENT
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|
 |2|Move controls|Moves as commanded|
 |3|Control to destination|Reaches destination|
+
+OBSTACLE DEECTION AND RESPONDING
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|
 |4|-|Obstacle detected 'LED blinks'|
-|5|Controls bot to avoid an obstacle|-|	
+|5|Controls bot to avoid an obstacle|-|
+
+DIGGING
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|	
 |6|Commands digging process|Starts digging|
+
+STORING
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|	
 |7|-|Stores collected material|
+
+MOISTURE DETECTION
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|	
 |8|-|Moisture presence checked|
 |9|-|Processing moisture test|	
 |10|-|displays moisture test result|
 |11|views results|-|
+
+RETURN MOVEMENT
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|	
 |12|Commands to return|	Returns back|
+
+SWITCH OFF
+
+|sno|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|	
 |13|Switch off| Shuts off|
 
 GLASS BOX
