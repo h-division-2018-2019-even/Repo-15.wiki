@@ -2,3 +2,20 @@ CIRCUIT DIAGRAM
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/ckt%20dgm.png)
 
+
+COST OF ITEMS
+
+|SNO|COMPONENTS|PRICE(RS)|
+|-|-|-|
+|1|arduino mega|825|
+|2|IR sensor|75|
+|3|DC motor|180|
+|4|stepper motor driver|95|
+|5|stepper motor|125|
+|6|toy servo|70|
+|7|12V 2A adapter|150|
+|8|bread board|60|
+|9|7805 IC|10|
+|10|Ultra sonic sensor|95|
+|-|Total|1685|
+
