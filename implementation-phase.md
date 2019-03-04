@@ -9,6 +9,10 @@ DIGGING
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(4).png)
 
 
+STORING AND MOISTURE DETECTION
+
+
+
 COST OF ITEMS
 
 |SNO|COMPONENTS|PRICE(RS)|
