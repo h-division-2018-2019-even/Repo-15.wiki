@@ -4,7 +4,9 @@ MOTION AND OBSTACLE DETECTION
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(1).png)
 
+DIGGING
 
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(4).png)
 
 
 COST OF ITEMS
