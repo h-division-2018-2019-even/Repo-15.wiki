@@ -33,7 +33,6 @@ FLOW CHART
 
 DIGGING
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(8).png)
 
 STORING
 
@@ -43,5 +42,8 @@ INITIALIZING MOTION AND OBSTACLE DETECTION
 
 3D MODEL
 
+DIGGING
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(9).png)
 
 
