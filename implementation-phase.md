@@ -15,19 +15,16 @@ STORING AND MOISTURE DETECTION
 
 COST OF ITEMS
 
-|SNO|COMPONENTS|PRICE(RS)|
-|-|-|-|
-|1|arduino mega|825|
-|2|IR sensor|78|
-|3|DC motor x 2|180|
-|4|stepper motor driver|95|
-|5|stepper motor|125|
-|6|toy servo|70|
-|7|12V 2A adapter|150|
-|8|bread board|60|
-|9|7805 IC|10|
-|10|Ultra sonic sensor|95|
-|-|Total|1685|
+|SNO|Part name|Material|Description|Quantity|Fabrication process|
+|-|-|-|-|-|-|
+|1|storage compartment|acrylic sheets||5|cutting and bending|
+|2|dc motor||12v 30rpm|2||
+|3|stepper motor||28BYJ48|1||
+|4|motor driver||ULN2003|1||
+|5|relay||2 channel|2||
+|6|micro controller||Arduino mega|1||
+|7|obstacle sensor||Ultra sonic sensor|2||
+|8|moisture sensor||Resistive moisture sensor|1||
 
 FLOW CHART
 
