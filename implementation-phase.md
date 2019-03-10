@@ -18,8 +18,8 @@ COST OF ITEMS
 |SNO|COMPONENTS|PRICE(RS)|
 |-|-|-|
 |1|arduino mega|825|
-|2|IR sensor|75|
-|3|DC motor|180|
+|2|IR sensor|78|
+|3|DC motor x 2|180|
 |4|stepper motor driver|95|
 |5|stepper motor|125|
 |6|toy servo|70|
