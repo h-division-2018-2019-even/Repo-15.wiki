@@ -8,7 +8,6 @@ DIGGING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(4).png)
 
-
 STORING AND MOISTURE DETECTION
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(5).png)
@@ -33,16 +32,17 @@ COST OF ITEMS
 
 FLOW CHART
 
-DIGGING
+DIGGING AND STORING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(14).png)
-
-STORING
-
 
 INITIALIZING MOTION AND OBSTACLE DETECTION
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(13).png)
+
+MOISTURE DETECTION
+
+
 
 
 3D MODEL
