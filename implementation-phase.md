@@ -2,7 +2,7 @@ CIRCUIT DIAGRAM
 
 MOTION AND OBSTACLE DETECTION
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(1).png)
+
 
 DIGGING
 
@@ -10,7 +10,7 @@ DIGGING
 
 STORING AND MOISTURE DETECTION
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(5).png)
+
 
 COST OF ITEMS
 
