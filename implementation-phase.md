@@ -38,11 +38,11 @@ DIGGING AND STORING
 
 INITIALIZING MOTION AND OBSTACLE DETECTION
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(13).png)
+
 
 MOISTURE DETECTION
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(20).png)
+
 
 
 3D MODEL
@@ -53,11 +53,11 @@ DIGGING
 
 STORAGE COMPARTMENT
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(10).png)
+
 
 STEPPER MOTOR HOUSING
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(21).png)
+
 
 
 
