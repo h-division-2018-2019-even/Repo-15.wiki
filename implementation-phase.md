@@ -47,7 +47,7 @@ MOISTURE DETECTION
 
 
 ## MOISTURE DETECTION FLOW CHART
-![]
+![](https://user-images.githubusercontent.com/46991711/54339638-73c88480-465b-11e9-96dc-dc075ba9b9be.png)
 
 3D MODEL
 
