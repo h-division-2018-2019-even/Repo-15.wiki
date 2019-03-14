@@ -58,6 +58,9 @@ DIGGING
 STORAGE COMPARTMENT FLOW CHART
 ![](https://user-images.githubusercontent.com/46991583/54340074-914a1e00-465c-11e9-9e3e-0fd0ec740d68.png)
 
+![](https://user-images.githubusercontent.com/46991583/54340248-f736a580-465c-11e9-8439-711a179e0dc4.png)
+
+
 
 
 
