@@ -55,7 +55,9 @@ DIGGING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(9).png)
 
-STORAGE COMPARTMENT
+STORAGE COMPARTMENT FLOW CHART
+![](https://user-images.githubusercontent.com/46991583/54340074-914a1e00-465c-11e9-9e3e-0fd0ec740d68.png)
+
 
 
 
