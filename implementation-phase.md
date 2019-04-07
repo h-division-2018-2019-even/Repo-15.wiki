@@ -38,17 +38,6 @@ DIGGING AND STORING
 
 INITIALIZING MOTION AND OBSTACLE DETECTION
 
-
-
-MOISTURE DETECTION
-
-
-![](https://user-images.githubusercontent.com/46991711/54339336-9017f180-465a-11e9-8769-863c65739f57.jpg)
-
-
-## MOISTURE DETECTION FLOW CHART
-![](https://user-images.githubusercontent.com/46991711/54339638-73c88480-465b-11e9-96dc-dc075ba9b9be.png)
-
 3D MODEL
 
 DIGGING
@@ -72,8 +61,4 @@ ULTRA SONIC SENSOR
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Ultrasonic.png)
 
-
-MOISTURE SENSOR
-
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Moisture.png)
 
