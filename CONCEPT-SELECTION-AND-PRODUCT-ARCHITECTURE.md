@@ -57,7 +57,7 @@ CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS
 
 FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/functional%20tree%202.png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(30).png)
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(27).png)
 
@@ -85,27 +85,19 @@ SYSTEM INTERACTION DETAILS TABLE
 
 2. DIGGING
 
-|SNO|INTERACTIONS|STORING|MOISTURE DETECTION|INITIALIZING MOTION AND OBSTACLE DETECTION|
-|-|-|-|-|-|
-|1|Material|*|*||
-|2|Data|*|*|*|
-|3|Energy|*|*|*|
-|4|Spatial|*|||
+|SNO|INTERACTIONS|STORING|INITIALIZING MOTION AND OBSTACLE DETECTION|
+|-|-|-|-|
+|1|Material|*||
+|2|Data|*|*|
+|3|Energy|*|*|
+|4|Spatial|*||
 
 3. STORING
 
-|SNO|INTERACTIONS|DIGGING|MOISTURE DETECTION|INITIALIZING MOTION AND OBSTACLE DETECTION|
-|-|-|-|-|-|
-|1|Material|*|*||
-|2|Data|*|*|*|
-|3|Energy|*|||
-|4|Spatial|*||*|
+|SNO|INTERACTIONS|DIGGING|INITIALIZING MOTION AND OBSTACLE DETECTION|
+|-|-|-|-|
+|1|Material|*||
+|2|Data|*|*|
+|3|Energy|*||
+|4|Spatial|*|*|
 
-4. MOISTURE SENSING
-
-|SNO|INTERACTIONS|DIGGING|STORING|INITIALIZING MOTION AND OBSTACLE DETECTION|
-|-|-|-|-|-|
-|1|Material||*||
-|2|Data||*||
-|3|Energy||||
-|4|Spatial||||
