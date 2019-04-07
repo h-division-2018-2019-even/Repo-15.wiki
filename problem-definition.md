@@ -18,17 +18,15 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |11|Do you  want it to include a storage compartment |The excavator should have a storage function|function|
 |12|Do you want it to detect obstacles|yes it should detect obstacles|function|
 |13|How do you want the excavator to be controlled|the excavator should have wireless controls|function|
-|14|Do you want it to include moisture detection|it should detect moisture|function|
 
 REQUIREMENT TABLE
 
 |SI NO|Observation|Requirements|
 |-|-|-|
 |1|All terrain|Track wheels or tyres|
-|2|moisture detection|Should be able to detect moisture in the soil|
-|3|wireless controller|required to control bot|
-|4|obstacle detection|the bot should be able to detect incoming obstacles|
-|5|The excavator should be able to carry heavy load|Should have high storage|
+|2|wireless controller|required to control bot|
+|3|obstacle detection|the bot should be able to detect incoming obstacles|
+|4|The excavator should be able to carry heavy load|Should have high storage|
 
 
 CLIENTS OBJECTIVE
@@ -79,10 +77,9 @@ FUNCTIONS
 1. Storage function
 2. obstacle detection
 3. should have wireless control
-4. moisture detection
 
 PROBLEM DEFINITION VERSION 1.3
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with obstacle detection,moisture sensors and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with obstacle detection and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
  
 
