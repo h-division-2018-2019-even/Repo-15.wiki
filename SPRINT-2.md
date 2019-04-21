@@ -4,6 +4,7 @@ The mechanical parts we used are a metal sheet for the digging bucket,M2 nut's a
 The electronic parts used here are a metal servo motor,jumper wires
 
 CODE
+
  else if(data=='6')
    {Serial.println("STORE");
      for (pos = 15; pos <= 110; pos += 1) { 
