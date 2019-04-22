@@ -5,6 +5,11 @@ MOVEMENT SUBSYSTEM
 The mechanical parts we used here are a 8mm thick foam board,M3 nut's,M3 bolt's,M3 washer's,motor, motor clamps and dummy shaft
 The electronic parts are relay's,arduino mega 2560,jumper wires,bread board and motor's.
 
+FABRICATION PROCESS
+
+The foam board is drilled to fit the motor clamps where at one end motors are fit and the other end dummy shafts are used.
+The motors are then connected to 2 channel relays which is connected to arduino mega 2560 and a 12V power supply.
+
 CODE
 {
   char data=Serial.read();
