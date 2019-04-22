@@ -3,6 +3,10 @@ DIGGING SUBSYSTEM
 The mechanical parts we used are a metal sheet for the digging bucket,M2 nut's and bolt's,M6 nut's and bolt's
 The electronic parts used here are a metal servo motor,jumper wires
 
+FABRICATION PROCESS
+
+A thin metal sheet is taken cut into required dimensions which is later folded into a digging bucket like structure. The bucket is connected to a metal servo and a shaft.
+
 CODE
 
  else if(data=='6')
