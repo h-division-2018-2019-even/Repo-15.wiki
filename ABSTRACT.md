@@ -1,1 +1,1 @@
-FG
+The main aim of the SAND MASTER is to be able to collect the required samples and to have agile movement, light weight and cost effective.
