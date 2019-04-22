@@ -11,6 +11,7 @@ The foam board is drilled to fit the motor clamps where at one end motors are fi
 The motors are then connected to 2 channel relays which is connected to arduino mega 2560 and a 12V power supply.
 
 CODE
+
 {
   char data=Serial.read();
 
