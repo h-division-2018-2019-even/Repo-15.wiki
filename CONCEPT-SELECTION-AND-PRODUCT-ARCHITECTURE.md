@@ -59,7 +59,7 @@ FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(30).png)
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(27).png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(32).png)
 
 SUB-SYSTEM'S
 
