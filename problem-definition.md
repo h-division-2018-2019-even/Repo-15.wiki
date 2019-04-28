@@ -16,7 +16,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |9|What will be the weight of the excavator|The weight will be less than 8kg|constraint|
 |10|How much is your budget|It will cost less than 4000 RS|constraint|
 |11|Do you  want it to include a storage compartment |The excavator should have a storage function|function|
-|12|Do you want it to detect obstacles|yes it should detect obstacles|function|
+|12|Do you want it to have a removable storage container|yes it should have a removable storage container|function|
 |13|How do you want the excavator to be controlled|the excavator should have wireless controls|function|
 
 REQUIREMENT TABLE
@@ -75,11 +75,11 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 
 FUNCTIONS
 1. Storage function
-2. obstacle detection
+2. removable storage container
 3. should have wireless control
 
 PROBLEM DEFINITION VERSION 1.3
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with obstacle detection and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with removable storage container and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
  
 
