@@ -77,9 +77,10 @@ FUNCTIONS
 1. Storage function
 2. removable storage container
 3. should have wireless control
+4. Removable track belts
 
 PROBLEM DEFINITION VERSION 1.3
 
-ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with removable storage container and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
+ISRO in its next Chandrayaan project is willing to have an autonomous excavation bot which is user friendly, which is an all terrain vehicle,should be able to dig and store collected material and be portable. It should cost less than 4000 Rs, should not weigh more than 8kgs and size should not exceed 1m, bredth should not exceed 50cm, should be able to last up to 3 hours or more, it should include a storage function,along with removable storage container, removable track belts and must have wireless control and be helpful for collecting sample (mud, sand or gravels) for scientific study. 
  
 
