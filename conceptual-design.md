@@ -11,13 +11,6 @@ MOVEMENT
 |2|Move controls|Moves as commanded|
 |3|Control to destination|Reaches destination|
 
-OBSTACLE DEECTION AND RESPONDING
-
-|sno|USER INTERACTION|SYSTEM BEHAVIOR|
-|-|-|-|
-|4|-|Obstacle detected 'LED blinks'|
-|5|Controls bot to avoid an obstacle|-|
-
 DIGGING
 
 |sno|USER INTERACTION|SYSTEM BEHAVIOR|
