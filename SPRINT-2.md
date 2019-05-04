@@ -5,7 +5,7 @@ The electronic parts used here are a metal servo motor,jumper wires
 
 FABRICATION PROCESS
 
-A thin metal sheet is taken cut into required dimensions which is later folded into a digging bucket like structure. The bucket is connected to a metal servo and a shaft.
+A thin metal sheet is taken cut into required dimensions which is folded in such a way that it is able to collect maximum samples and a foam sheet is fit in between such a way that the collected samples fall into the storage. The bucket is connected to a metal servo and a shaft.
 
 CODE
 
