@@ -16,7 +16,7 @@ COST OF ITEMS
 
 |SNO|Part name|Material|Description|Quantity|Fabrication process|
 |-|-|-|-|-|-|
-|1|storage compartment|acrylic sheets||5|cutting and bending|
+|1|storage compartment|foam sheet||5|cutting and bending|
 |2|dc motor||12v 30rpm|2||
 |3|stepper motor||28BYJ48|1||
 |4|motor driver||ULN2003|1||
