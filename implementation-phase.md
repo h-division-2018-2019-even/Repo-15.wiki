@@ -1,12 +1,11 @@
 CIRCUIT DIAGRAM
 
-MOTION AND OBSTACLE DETECTION
-
+MOTION
 
 
 DIGGING
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(4).png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(37).png)
 
 STORING AND MOISTURE DETECTION
 
