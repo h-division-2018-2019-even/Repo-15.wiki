@@ -18,7 +18,7 @@ COST OF ITEMS
 |-|-|-|-|-|-|
 |1|storage compartment|foam sheet||5|cutting and bending|
 |2|dc motor||12v 30rpm|2||
-|3|stepper motor||28BYJ48|1||
+|3|Metal servo||MG995|1||
 |4|motor driver||ULN2003|1||
 |5|relay||2 channel|2||
 |6|micro controller||Arduino mega|1||
