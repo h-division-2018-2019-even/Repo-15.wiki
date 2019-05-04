@@ -37,7 +37,7 @@ SWITCH OFF
 
 GLASS BOX
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/glass%20box%202.png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(34).png)
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/key%20words.png)
 
 
@@ -48,9 +48,9 @@ BLACK BOX
 MAIN FUNCTIONS
 
 1. Storage function
-2. obstacle detection
+2. remvable track belts
 3. should have wireless control
-4. moisture detection
+4. removable mini storage
 5. Digging
 
 
