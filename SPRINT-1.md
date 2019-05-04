@@ -7,8 +7,9 @@ The electronic parts are relay's,arduino mega 2560,jumper wires,bread board and 
 
 FABRICATION PROCESS
 
-The foam board is drilled to fit the motor clamps where at one end motors are fit and the other end dummy shafts are used.
-The motors are then connected to 2 channel relays which is connected to arduino mega 2560 and a 12V power supply.
+The foam board which was cut into the required proportion is drilled to fit the motor clamps where at one end motors are fit and the other end dummy shafts are used.
+The motors are then connected to 2 channel relays which is inturn connected to an arduino mega 2560 and a 12V power supply.
+The power supply used varied 12v lead acid battery and 12v adapter. 
 
 CODE
 
