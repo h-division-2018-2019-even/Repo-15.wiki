@@ -48,7 +48,7 @@ BLACK BOX
 MAIN FUNCTIONS
 
 1. Storage function
-2. remvable track belts
+2. removable track belts
 3. should have wireless control
 4. removable mini storage
 5. Digging
