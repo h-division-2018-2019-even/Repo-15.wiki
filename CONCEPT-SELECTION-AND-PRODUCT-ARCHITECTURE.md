@@ -63,10 +63,9 @@ FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
 SUB-SYSTEM'S
 
-1. Initializing motion and Obstacle detection
-2. Digging
-3. storing
-4. moisture sensing
+1. Digging
+2. storing
+
 
 SYSTEM INTERACTION DETAILS TABLE
 
