@@ -53,7 +53,7 @@ Keeping in mind the scores given the selected design is **design 1**
 
 CLUSTERING OF FUNCTIONS AND SUB-FUNCTIONS 
 
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/glass.png)
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(36).png)
 
 FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
@@ -67,10 +67,6 @@ SUB-SYSTEM'S
 2. Digging
 3. storing
 4. moisture sensing
-
-CLUSTERING FUNCTIONS TO FORM SUB SYSTEMS
-
-![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/heirarchy.png)
 
 SYSTEM INTERACTION DETAILS TABLE
 
