@@ -8,9 +8,6 @@ DIGGING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(37).png)
 
-STORING AND MOISTURE DETECTION
-
-
 
 COST OF ITEMS
 
@@ -35,6 +32,10 @@ FLOW CHART
 DIGGING AND STORING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(14).png)
+
+LOCOMOTION
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(40).png)
 
 
 3D MODEL
