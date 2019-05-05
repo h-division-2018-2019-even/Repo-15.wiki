@@ -78,6 +78,8 @@ SYSTEM INTERACTION DETAILS TABLE
 |3|Energy|*|||
 |4|Spatial|*|||
 
+Motion subsystem interacts the digging subsystem by material,data,energy and spatial but the storage subsystem only interacts materially.
+
 2. DIGGING
 
 |SNO|INTERACTIONS|STORING|INITIALIZING MOTION|
@@ -86,6 +88,8 @@ SYSTEM INTERACTION DETAILS TABLE
 |2|Data|*|*|
 |3|Energy|*|*|
 |4|Spatial|*||
+
+digging subsystem interacts the storage subsystem by material,data,energy and spatial but the storage subsystem interacts by data and energy.
 
 3. STORING
 
@@ -96,3 +100,4 @@ SYSTEM INTERACTION DETAILS TABLE
 |3|Energy|*||
 |4|Spatial|*|*|
 
+storage subsystem interacts the digging subsystem by material,data,energy and spatial but the motion subsystem interacts by data and spatial.
