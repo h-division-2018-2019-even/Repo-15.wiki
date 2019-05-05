@@ -9,7 +9,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |2|what type of terrain do you want it travel on|The excavator is an all terrain vehicle|objective|
 |3|What is the purpose of the bot|it will be used to collect mud, sand and gravel|objective|
 |4|Do you want the excavator to be portable|The excavator is portable in size|objective|
-|5|what is the range of the controller required|The excavator an be controlled till a distance of 10m|constraint|
+|5|what is the range of the controller required|The excavator an be controlled till a distance of 4m|constraint|
 |6|How long do you want its battery power to last|It should be able to last up to 3 hours or more|constraint|
 |7|How much load do you want it carry|It should be able to carry more than 150 gm|constraint|
 |8|What is the size of the excavator|The length should be less than 1m, the bredth should be less than 50cm|constraint|
