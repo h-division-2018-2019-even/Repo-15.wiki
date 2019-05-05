@@ -24,10 +24,10 @@ COST OF ITEMS
 |6|micro controller||Arduino mega|1||
 |7|obstacle sensor||Ultra sonic sensor|2||
 |8|moisture sensor||Resistive moisture sensor|1||
-|9|Wifi Module||ESP8266|1||
+|9|Bluetooth Module||HC-05|1||
 |10|Wheels|Polycarbonate Plastic|Strong Thermoplastic|4||
 |11|Nuts and Bolts|Steel||||
-|12|LED|||||
+|12|Track belts|rubber||2||
 
 
 FLOW CHART
