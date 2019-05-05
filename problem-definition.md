@@ -24,9 +24,9 @@ REQUIREMENT TABLE
 
 |SI NO|Observation|Requirements|
 |-|-|-|
-|1|All terrain|Track wheels or tyres|
+|1|All terrain|tyres|
 |2|wireless controller|required to control bot|
-|3|obstacle detection|the bot should be able to detect incoming obstacles|
+|3|removable track belts|belt on wheels|
 |4|The excavator should be able to carry heavy load|Should have high storage|
 
 
