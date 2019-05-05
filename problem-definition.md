@@ -18,6 +18,7 @@ ISRO in its next Chandrayaan project is willing to have an autonomous excavation
 |11|Do you  want it to include a storage compartment |The excavator should have a storage function|function|
 |12|Do you want it to have a removable storage container|yes it should have a removable storage container|function|
 |13|How do you want the excavator to be controlled|the excavator should have wireless controls|function|
+|14|how do you want the bot to traverse the biome|the bot should include a removable track belt|function|
 
 REQUIREMENT TABLE
 
