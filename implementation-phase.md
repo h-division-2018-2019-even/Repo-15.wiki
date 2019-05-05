@@ -36,7 +36,6 @@ DIGGING AND STORING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(14).png)
 
-INITIALIZING MOTION AND OBSTACLE DETECTION
 
 3D MODEL
 
@@ -44,8 +43,7 @@ DIGGING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(9).png)
 
-STORAGE COMPARTMENT FLOW CHART
-![](https://user-images.githubusercontent.com/46991583/54340074-914a1e00-465c-11e9-9e3e-0fd0ec740d68.png)
+STORAGE COMPARTMENT
 
 ![](https://user-images.githubusercontent.com/46991583/54340248-f736a580-465c-11e9-8439-711a179e0dc4.png)
 
@@ -56,6 +54,10 @@ STORAGE COMPARTMENT FLOW CHART
 SERVO MOTOR HOUSING
 
 ![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(21).png)
+
+Wheels
+
+![](https://github.com/h-division-2018-2019-even/Repo-15/blob/master/Screenshot%20(15).png)
 
 
 
